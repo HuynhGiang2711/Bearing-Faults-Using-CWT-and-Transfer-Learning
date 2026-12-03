@@ -1,0 +1,1 @@
+# Bearing-Faults-Using-CWT-and-Transfer-Learning
